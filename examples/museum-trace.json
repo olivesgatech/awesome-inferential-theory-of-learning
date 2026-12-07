@@ -1,0 +1,45 @@
+{
+  "case": "museum-bird-01",
+  "status": "Fictional teaching example; the specimen, accession, and catalog entry are invented.",
+  "goal": "Choose the better-supported species among the two candidates, citing the available evidence; abstain if the evidence conflicts.",
+  "boundary": "The session initially sees the photograph, accession, and identification key. The catalog is callable but its records are not in the session.",
+  "initial_sources": {"initial-photo": "initial_state.photo", "initial-accession": "initial_state.accession", "initial-key": "initial_state.working_key"},
+  "initial_state": {
+    "candidates": ["Roseate Spoonbill", "American Flamingo"],
+    "photo": "A faded pink wading bird. Bill shape is partly visible; its tip is indistinct.",
+    "accession": "EX-017",
+    "working_key": "Among these two candidates, a widened spoon-like bill tip supports spoonbill; a deep, sharply bent bill supports flamingo."
+  },
+  "cost_units": {"compute": "illustrative work units", "acquisition": "illustrative catalog-call units"},
+  "steps": [
+    {
+      "step": 0, "event": "Describe the visible features and retain both candidates.",
+      "operator_interpretation": ["char"], "observation": null, "uses_sources": ["initial-photo"],
+      "cost": {"compute": 1, "acquisition": 0}
+    },
+    {
+      "step": 1, "event": "Reword the visitor's question as a lookup for accession EX-017.",
+      "operator_interpretation": ["reform"], "observation": null, "uses_sources": ["initial-accession"],
+      "cost": {"compute": 1, "acquisition": 0}
+    },
+    {
+      "step": 2, "event": "Request the matching accession record and insert its returned field note.",
+      "operator_interpretation": ["assoc", "sort", "ins"],
+      "observation": {"source_id": "catalog-EX-017-v1", "first_seen_step": 2, "edition": "v1", "record_date": "1954-04-09", "text": "Coastal marsh. Observer sketched a long straight bill widening at the tip, sweeping side to side in shallow water."},
+      "uses_sources": ["initial-accession"], "cost": {"compute": 1, "acquisition": 1}
+    },
+    {
+      "step": 3, "event": "Apply the working key to the field note and compare it with the indistinct bill in the photograph.",
+      "operator_interpretation": ["deriv", "disc"], "observation": null,
+      "uses_sources": ["initial-key", "initial-photo", "catalog-EX-017-v1"],
+      "cost": {"compute": 2, "acquisition": 0}
+    },
+    {
+      "step": 4, "event": "Return the better-supported candidate, its source, and the limit of the image evidence.",
+      "operator_interpretation": ["pred"], "observation": null, "uses_sources": ["catalog-EX-017-v1", "initial-photo"],
+      "output": "Roseate Spoonbill is the better-supported of the two candidates. The accession note describes a spoon-like bill tip; the faded photograph alone does not resolve that feature.",
+      "stop_reason": "An answer with provenance satisfies the stated two-candidate goal.",
+      "cost": {"compute": 1, "acquisition": 0}
+    }
+  ]
+}

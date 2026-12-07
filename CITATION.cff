@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "To cite the position paper that this collection accompanies, use the preferred citation below."
+title: "Awesome Inferential Theory of Learning"
+type: dataset
+authors:
+  - family-names: Prabhushankar
+    given-names: Mohit
+  - family-names: AlRegib
+    given-names: Ghassan
+license: CC-BY-NC-4.0
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Prabhushankar
+      given-names: Mohit
+    - family-names: AlRegib
+      given-names: Ghassan
+  title: "Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models"
+  conference:
+    name: "40th Conference on Neural Information Processing Systems (NeurIPS 2026), Position Paper Track"
+  year: 2026
+  url: "https://neurips.cc/virtual/2026/poster/139992"

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="337" viewBox="0 0 940 337" role="img" aria-labelledby="title desc">
+<title id="title">One decision in an inference trajectory</title>
+<desc id="desc">Given the goal, budget, and current state, choose an operation. It may reorganize current information or acquire an external observation. Update the state, then read out an answer or repeat.</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#456173"/></marker></defs>
+<rect width="940" height="337" rx="14" fill="#f6f8f8"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="28" y="36" font-size="15" font-weight="bold" fill="#42606d" letter-spacing="1.4">ONE STEP OF TEST-TIME COMPUTATION</text>
+<g fill="none" stroke="#456173" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)">
+<path d="M201 161 H256"/><path d="M447 154 H467 V99 H493"/><path d="M447 168 H467 V222 H493"/>
+<path d="M695 99 H718 V150 H739"/><path d="M695 222 H718 V173 H739"/>
+<path d="M827 208 V285 H348 V209" stroke-dasharray="6 6"/>
+</g>
+<rect x="24" y="122" width="177" height="80" rx="10" fill="#dfeaf1" stroke="#68869b"/>
+<rect x="258" y="115" width="186" height="92" rx="10" fill="#183e56"/>
+<rect x="497" y="61" width="196" height="77" rx="10" fill="#e4ecf4" stroke="#849aad"/>
+<rect x="497" y="183" width="196" height="78" rx="10" fill="#e0efe8" stroke="#6f9981"/>
+<rect x="743" y="117" width="173" height="91" rx="10" fill="#f7ecd6" stroke="#ad915d"/>
+<g text-anchor="middle" fill="#192e40" font-size="17" font-weight="bold"><text x="112" y="156">Current state</text><text x="351" y="154" fill="white">Choose an operation</text><text x="595" y="92">Work internally</text><text x="595" y="215">Acquire evidence</text><text x="829" y="153">Updated state</text></g>
+<g text-anchor="middle" fill="#324c58" font-size="13"><text x="112" y="181">Knowledge and uncertainty</text><text x="351" y="179" fill="#e5f0f6">Given the goal and costs</text><text x="595" y="115">Derive, sort, compress…</text><text x="595" y="239">Receive an observation</text><text x="829" y="178">Read out an answer</text><text x="590" y="310">Continue if the next operation is worth its cost.</text></g>
+</g></svg>
