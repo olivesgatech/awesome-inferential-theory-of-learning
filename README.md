@@ -68,3 +68,7 @@ Mohit Prabhushankar and Ghassan AlRegib. **Inferential Theory of Learning as a F
 Contributions can add a reading, correct an operator mapping, or propose a comparison with another theory. See [contribution guidelines](CONTRIBUTING.md) and [reuse terms](LICENSE.md).
 
 The original companion text, catalog annotations, diagram, and utilities are shared under [CC BY-NC 4.0](LICENSE.md).
+
+## Acknowldgement
+
+The work is supported by the Franklin Foundation through the John and Marilu McCarty Chair Professorship and by the ML4Seismic Consortium at Georgia Tech.
