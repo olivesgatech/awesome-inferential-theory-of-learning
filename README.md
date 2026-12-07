@@ -2,23 +2,28 @@
 
 **Test-time computation in foundation models** · [NeurIPS 2026 position paper](https://neurips.cc/virtual/2026/poster/139992) · [OpenReview](https://openreview.net/forum?id=zuBABOLynT) · [Annotated reading list](READING-LIST.md) · [BibTeX](references.bib)
 
-A model answers a question, checks a source, and revises its answer. The weights can stay fixed throughout. What changed between the first answer and the last? Which step supplied evidence, which step made existing evidence usable, and was the improvement worth the cost?
-
-This collection accompanies **[Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models](https://neurips.cc/virtual/2026/poster/139992)** by **Mohit Prabhushankar and Ghassan AlRegib** (Georgia Institute of Technology), NeurIPS 2026, Position Paper Track. It follows the paper from Michalski’s classical inferential theory of learning (ITL) to a proposed probabilistic account of reasoning, prompting, and interaction with external tools.
+This repository accompanies **[Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models](https://neurips.cc/virtual/2026/poster/139992)** by **Mohit Prabhushankar and Ghassan AlRegib** (Georgia Institute of Technology), NeurIPS 2026, Position Paper Track. It follows the paper from Michalski’s classical inferential theory of learning (ITL) to a proposed probabilistic account of reasoning, prompting, and interaction with external tools.
 
 ![A policy chooses an operation on the current state. The operation may work internally or acquire an observation. Both paths update the state, after which the system can stop or choose again.](assets/inference-loop.svg)
 
-*An original guide to §§2–3. The external observation is optional. A deterministic calculator can help a limited decoder without telling the system anything new about the world.*
+*A guide to §§2–3. The external observation is optional. A deterministic calculator can help a limited decoder without telling the system anything new about the world.*
+
+> [!IMPORTANT]
+> Inferential Theory of Learning should be extended and adopted as a theory of inference-time computation for deployed foundation models
 
 ## The position in three claims
 
-1. **The trajectory matters.** Two systems can emit the same answer even though one recognized a familiar pattern and the other proposed a hypothesis, acquired a measurement, and ruled out an alternative. The final answer alone cannot tell those histories apart.
-2. **Operations can be compared across systems.** ITL names changes to a knowledge state: for example, inserting evidence, specializing a rule, deriving a consequence, or deleting an obsolete premise. Retrieval, prompting, and search each compose several such operations.
+1. **Trajectory must be studied at inference.** Two systems can output the same answer even though one recognized a familiar pattern and the other proposed a hypothesis, acquired a measurement, and ruled out an alternative. The final answer alone cannot tell those histories apart.
+2. **Operations can be compared across systems.** ITL describes transmutations as changes to a knowledge state: for example, inserting evidence, specializing a rule, deriving a consequence, or deleting an obsolete premise. Retrieval, prompting, and search each compose several such operations.
 3. **Choosing the next operation is a decision under uncertainty and cost.** The paper proposes a probabilistic policy over operations and a system-level information bottleneck. The information bound follows under a stated Markov assumption. Learning a useful policy or estimating its information gains on real model traces remains an open problem.
 
-The difference between the three strategies is visible in one bird-identification task. **Induction** generalizes a bill-shape rule from labeled sightings. **Deduction** applies an accepted identification rule to observed features. **Abduction** proposes that unusual lighting explains an unexpected color. The proposal can then guide what to check. The [paper’s spoonbill figure](docs/paper-map.md#figure-1-the-decoder-stays-fixed) illustrates why the intermediate knowledge states matter.
+ITL explicitly instantiates three forms of reasoning. The [paper’s spoonbill figure](docs/paper-map.md#figure-1-the-decoder-stays-fixed) illustrates why the intermediate knowledge states matter for all three types of reasoning:
 
-## Explore the collection
+1. **Induction** generalizes a bill-shape rule from labeled sightings.
+2. **Deduction** applies an accepted identification rule to observed features.
+3. **Abduction** proposes that unusual lighting explains an unexpected color. The proposal can then guide what to check.
+
+## Explore the repository
 
 | If you want to… | Start here |
 | --- | --- |
@@ -51,4 +56,4 @@ Mohit Prabhushankar and Ghassan AlRegib. **Inferential Theory of Learning as a F
 
 Contributions can add a reading, correct an operator mapping, or propose a comparison with another theory. See [contribution guidelines](CONTRIBUTING.md) and [reuse terms](LICENSE.md).
 
-The original companion text, catalog annotations, diagram, and utilities are shared under [CC BY-NC 4.0](LICENSE.md), the same terms as the lifecycle collection. Figure 1 is credited to the position paper; the paper, its figure, and linked works remain subject to their own terms.
+The original companion text, catalog annotations, diagram, and utilities are shared under [CC BY-NC 4.0](LICENSE.md).
