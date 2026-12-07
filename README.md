@@ -1,6 +1,6 @@
 # Awesome Inferential Theory of Learning
 
-<p align="center">**Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models**.</p>**
+**Framework for Test-Time Computation in Foundation Models, including reasoning, intelligent prompting, and agentic AI**
 
 > [!Useful Links]
 > [NeurIPS 2026 position paper](https://neurips.cc/virtual/2026/poster/139992) · [OpenReview](https://openreview.net/forum?id=zuBABOLynT) · [Annotated reading list](READING-LIST.md) · [BibTeX](references.bib)
