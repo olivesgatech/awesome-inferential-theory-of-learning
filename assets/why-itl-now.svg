@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="594" viewBox="0 0 880 594" role="img" aria-labelledby="why-title why-desc">
+  <title id="why-title">Why Inferential Theory of Learning now? What changes from one session to the next?</title>
+  <desc id="why-desc">A three-set Venn diagram. AI and machine learning study how models learn from data; HCI and UX study how people interact with systems; cognitive science studies how reasoning unfolds. Mixed initiative, knowledge tracing, and distributed cognition illustrate pairwise overlaps. The center places ITL as a proposed way to trace inferential operations across sessions. Example: propose a conjecture, find a counterexample, then narrow the claim.</desc>
+  <defs>
+    <clipPath id="set-ml"><ellipse cx="310" cy="225" rx="231" ry="148"/></clipPath>
+    <clipPath id="set-hci"><ellipse cx="570" cy="225" rx="231" ry="148"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="878" height="592" rx="16" fill="#fbfcfa" stroke="#d9e1df"/>
+  <g font-family="DejaVu Sans,Arial,Helvetica,sans-serif" fill="#193849">
+    <text x="35" y="30" fill="#41626b" font-size="13" font-weight="bold" letter-spacing="1.55">HUMAN–AI REASONING ACROSS SESSIONS</text>
+    <text x="33" y="64" font-size="30" font-weight="bold">What changes from one session to the next?</text>
+    <g>
+      <ellipse cx="310" cy="225" rx="231" ry="148" fill="#dfedf8"/>
+      <ellipse cx="570" cy="225" rx="231" ry="148" fill="#fae7d8"/>
+      <ellipse cx="440" cy="352" rx="231" ry="148" fill="#deeee5"/>
+      <g clip-path="url(#set-ml)">
+        <ellipse cx="570" cy="225" rx="231" ry="148" fill="#e3deeb"/>
+        <ellipse cx="440" cy="352" rx="231" ry="148" fill="#c6e3dc"/>
+      </g>
+      <g clip-path="url(#set-hci)">
+        <ellipse cx="440" cy="352" rx="231" ry="148" fill="#ede7ca"/>
+      </g>
+      <g clip-path="url(#set-ml)">
+        <g clip-path="url(#set-hci)">
+          <ellipse cx="440" cy="352" rx="231" ry="148" fill="#163f50"/>
+        </g>
+      </g>
+      <g fill="none" stroke-width="1.6">
+        <ellipse cx="310" cy="225" rx="231" ry="148" stroke="#6487a1"/>
+        <ellipse cx="570" cy="225" rx="231" ry="148" stroke="#a27b5e"/>
+        <ellipse cx="440" cy="352" rx="231" ry="148" stroke="#608b77"/>
+      </g>
+    </g>
+    <g text-anchor="middle">
+      <text x="239" y="180" font-size="31" font-weight="bold" fill="#23465f">AI / ML</text>
+      <text x="239" y="207" font-size="17" fill="#284b62">How models learn</text>
+      <text x="239" y="228" font-size="17" fill="#284b62">from data</text>
+      <text x="641" y="180" font-size="31" font-weight="bold" fill="#624230">HCI / UX</text>
+      <text x="641" y="207" font-size="17" fill="#634634">How people interact</text>
+      <text x="641" y="228" font-size="17" fill="#634634">with systems</text>
+      <text x="440" y="409" font-size="28" font-weight="bold" fill="#214e3f">Cognitive science</text>
+      <text x="440" y="437" font-size="17" fill="#2d5545">How people reason, remember,</text>
+      <text x="440" y="459" font-size="17" fill="#2d5545">and revise beliefs</text>
+      <g font-size="16" font-weight="bold">
+        <text x="440" y="148" fill="#49475a">Mixed</text>
+        <text x="440" y="168" fill="#49475a">initiative</text>
+        <text x="301" y="295" fill="#2c5456">Knowledge</text>
+        <text x="301" y="315" fill="#2c5456">tracing</text>
+        <text x="579" y="295" fill="#575332">Distributed</text>
+        <text x="579" y="315" fill="#575332">cognition</text>
+      </g>
+      <text x="440" y="259" fill="#ffffff" font-size="43" font-weight="bold">ITL</text>
+      <text x="440" y="281" fill="#f5faf8" font-size="16.5">Inferential</text>
+      <text x="440" y="301" fill="#f5faf8" font-size="16.5">operations</text>
+    </g>
+    <path d="M35 517 H845" stroke="#cbd7d3" stroke-width="1.35"/>
+    <g font-size="12.5" fill="#4c6870" font-weight="bold" letter-spacing="1">
+      <text x="51" y="544">EXAMPLE · SESSION 1</text>
+      <text x="340" y="544">SESSION 2</text>
+      <text x="625" y="544">SESSION 3</text>
+    </g>
+    <g font-size="18" font-weight="bold">
+      <text x="51" y="570">Propose a conjecture</text>
+      <text x="340" y="570">Find a counterexample</text>
+      <text x="625" y="570">Narrow the claim</text>
+    </g>
+    <g fill="none" stroke="#64817e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6">
+      <path d="M282 562 h25 m-6 -5 6 5 -6 5"/><path d="M583 562 h22 m-6 -5 6 5 -6 5"/>
+    </g>
+  </g>
+</svg>
