@@ -1,6 +1,9 @@
 # Awesome Inferential Theory of Learning
 
-**Test-time computation in foundation models** · [NeurIPS 2026 position paper](https://neurips.cc/virtual/2026/poster/139992) · [OpenReview](https://openreview.net/forum?id=zuBABOLynT) · [Annotated reading list](READING-LIST.md) · [BibTeX](references.bib)
+<p align="center">**Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models**.</p>**
+
+> [!Useful Links]
+> [NeurIPS 2026 position paper](https://neurips.cc/virtual/2026/poster/139992) · [OpenReview](https://openreview.net/forum?id=zuBABOLynT) · [Annotated reading list](READING-LIST.md) · [BibTeX](references.bib)
 
 This repository accompanies **[Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models](https://neurips.cc/virtual/2026/poster/139992)** by **Mohit Prabhushankar and Ghassan AlRegib** (Georgia Institute of Technology), NeurIPS 2026, Position Paper Track. It follows the paper from Michalski’s classical inferential theory of learning (ITL) to a proposed probabilistic account of reasoning, prompting, and interaction with external tools.
 
@@ -8,7 +11,7 @@ This repository accompanies **[Inferential Theory of Learning as a Framework for
 
 *A guide to §§2–3. The external observation is optional. A deterministic calculator can help a limited decoder without telling the system anything new about the world.*
 
-> [!IMPORTANT]
+> [!Position]
 > Inferential Theory of Learning should be extended and adopted as a theory of inference-time computation for deployed foundation models
 
 ## The position in three claims
@@ -48,7 +51,7 @@ ITL explicitly instantiates three forms of reasoning. The [paper’s spoonbill f
 | [The Information Bottleneck Method](https://arxiv.org/abs/physics/0004057) · ref. 15 | What changes when an inference transcript replaces the input as the object to compress? |
 | [Principles of Metareasoning](https://doi.org/10.1016/0004-3702(91)90015-C) · further reading | When is another computation worth more than stopping now? |
 
-The [full list](READING-LIST.md) includes every numbered reference in the position paper. Each entry explains a specific connection to ITL. Additional works are labeled **Further reading**. For the authors’ broader framework spanning pretraining, adaptation, and evaluation, see [Awesome Foundation Model Lifecycle](https://github.com/olivesgatech/awesome-foundation-model-lifecycle).
+The [full list](READING-LIST.md) includes every numbered reference in the position paper. Each entry explains a specific connection to ITL. Additional works are labeled **Further reading**. Note that this repository discusses inferential learning *after* a foundation model is trained. For the authors’ broader framework spanning pretraining, adaptation, alignment, red teaming, and benchmarking, see [Awesome Foundation Model Lifecycle](https://github.com/olivesgatech/awesome-foundation-model-lifecycle).
 
 ## Cite and contribute
 
