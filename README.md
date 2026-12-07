@@ -2,7 +2,7 @@
 
 **Framework for Test-Time Computation in Foundation Models, including reasoning, intelligent prompting, and agentic AI**
 
-> [!Important]
+> [!Note]
 > [NeurIPS 2026 position paper](https://neurips.cc/virtual/2026/poster/139992) · [OpenReview](https://openreview.net/forum?id=zuBABOLynT) · [Annotated reading list](READING-LIST.md) · [BibTeX](references.bib)
 
 This repository accompanies **[Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models](https://neurips.cc/virtual/2026/poster/139992)** by **Mohit Prabhushankar and Ghassan AlRegib** (Georgia Institute of Technology), NeurIPS 2026, Position Paper Track. It follows the paper from Michalski’s classical inferential theory of learning (ITL) to a proposed probabilistic account of reasoning, prompting, and interaction with external tools.
@@ -12,7 +12,7 @@ This repository accompanies **[Inferential Theory of Learning as a Framework for
 *A guide to §§2–3. The external observation is optional. A deterministic calculator can help a limited decoder without telling the system anything new about the world.*
 
 > [!Important]
-> Inferential Theory of Learning should be extended and adopted as a theory of inference-time computation for deployed foundation models
+> **Position: Inferential Theory of Learning should be extended and adopted as a theory of inference-time computation for deployed foundation models**
 
 ## The position in three claims
 
